@@ -1,16 +1,13 @@
-## Hi there 👋
+# Oi, eu sou o Matheus Vinicius! 👋
 
-<!--
-**msouza007/msouza007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Meu nome é Matheus Vinicius Rodrigues Bizerra de Souza, tenho 19 anos e sou fascinado por tecnologia e desenvolvimento de software. Atualmente, curso Análise e Desenvolvimento de Sistemas (ADS) na UNIFAFIRE – Pernambuco e já possuo diploma de Tecnólogo em ADS pelo SENAI – Pernambuco. 
 
-Here are some ideas to get you started:
+Tenho grande interesse em desenvolvimento web e backend, com experiência e estudos em JavaScript, HTML, CSS, PHP, MySQL, APIs, React, Python e Java (básico). Busco constantemente aprimorar minhas habilidades, aprender novas tecnologias e contribuir com projetos que impactem positivamente as pessoas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tecnologias
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,php,mysql,react,python,java,git,github,vscode" />
+</p>
